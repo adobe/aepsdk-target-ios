@@ -83,9 +83,7 @@
 		AA0000001111111100000003 /* TargetPrefetchTimeoutIntegrationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000001111111100000004 /* TargetPrefetchTimeoutIntegrationTests.swift */; };
 		BB8FF11E2602A72C006C80D9 /* FileManager+clear.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB8FF1152602A72B006C80D9 /* FileManager+clear.swift */; };
 		BB8FF11F2602A72C006C80D9 /* TestableNetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB8FF1162602A72B006C80D9 /* TestableNetworkService.swift */; };
-		BB8FF1202602A72C006C80D9 /* MockExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB8FF1172602A72B006C80D9 /* MockExtension.swift */; };
 		BB8FF1212602A72C006C80D9 /* MockUrlOpeningService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB8FF1182602A72B006C80D9 /* MockUrlOpeningService.swift */; };
-		BB8FF1222602A72C006C80D9 /* EventHub+reset.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB8FF1192602A72B006C80D9 /* EventHub+reset.swift */; };
 		BB8FF1232602A72C006C80D9 /* TargetNetworkServiceMock.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB8FF11A2602A72B006C80D9 /* TargetNetworkServiceMock.swift */; };
 		BB8FF1242602A72C006C80D9 /* TestableExtensionRuntime.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB8FF11B2602A72C006C80D9 /* TestableExtensionRuntime.swift */; };
 		BB8FF1252602A72C006C80D9 /* UserDefaults+clear.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB8FF11C2602A72C006C80D9 /* UserDefaults+clear.swift */; };
@@ -233,9 +231,7 @@
 		AA0000001111111100000004 /* TargetPrefetchTimeoutIntegrationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TargetPrefetchTimeoutIntegrationTests.swift; sourceTree = "<group>"; };
 		BB8FF1152602A72B006C80D9 /* FileManager+clear.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "FileManager+clear.swift"; sourceTree = "<group>"; };
 		BB8FF1162602A72B006C80D9 /* TestableNetworkService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TestableNetworkService.swift; sourceTree = "<group>"; };
-		BB8FF1172602A72B006C80D9 /* MockExtension.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MockExtension.swift; sourceTree = "<group>"; };
 		BB8FF1182602A72B006C80D9 /* MockUrlOpeningService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MockUrlOpeningService.swift; sourceTree = "<group>"; };
-		BB8FF1192602A72B006C80D9 /* EventHub+reset.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "EventHub+reset.swift"; sourceTree = "<group>"; };
 		BB8FF11A2602A72B006C80D9 /* TargetNetworkServiceMock.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TargetNetworkServiceMock.swift; sourceTree = "<group>"; };
 		BB8FF11B2602A72C006C80D9 /* TestableExtensionRuntime.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TestableExtensionRuntime.swift; sourceTree = "<group>"; };
 		BB8FF11C2602A72C006C80D9 /* UserDefaults+clear.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "UserDefaults+clear.swift"; sourceTree = "<group>"; };
@@ -463,9 +459,7 @@
 			children = (
 				9241029F260C01CA00DA88D2 /* MockPreviewManagerUIDelegate.swift */,
 				92410290260C008A00DA88D2 /* MockPreviewManager.swift */,
-				BB8FF1192602A72B006C80D9 /* EventHub+reset.swift */,
 				BB8FF1152602A72B006C80D9 /* FileManager+clear.swift */,
-				BB8FF1172602A72B006C80D9 /* MockExtension.swift */,
 				BB8FF11D2602A72C006C80D9 /* MockUIService.swift */,
 				BB8FF1182602A72B006C80D9 /* MockUrlOpeningService.swift */,
 				BB8FF11A2602A72B006C80D9 /* TargetNetworkServiceMock.swift */,
@@ -736,10 +730,8 @@
 				BBC428E6261663BE006E4A3F /* TargetPreviewManagerTests.swift in Sources */,
 				BB1DBEB825D30A4A00DDBA15 /* DeliveryRequestBuilderTests.swift in Sources */,
 				BB8FF11E2602A72C006C80D9 /* FileManager+clear.swift in Sources */,
-				BB8FF1222602A72C006C80D9 /* EventHub+reset.swift in Sources */,
 				BB1CE6B6260A76F1000BDEB8 /* TargetV5MigratorTests.swift in Sources */,
 				92410292260C008A00DA88D2 /* MockPreviewManager.swift in Sources */,
-				BB8FF1202602A72C006C80D9 /* MockExtension.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

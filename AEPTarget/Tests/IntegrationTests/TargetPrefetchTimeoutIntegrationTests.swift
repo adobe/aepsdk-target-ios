@@ -15,6 +15,7 @@ import AEPIdentity
 import AEPLifecycle
 @testable import AEPServices
 @testable import AEPTarget
+import AEPTestUtils
 import XCTest
 
 /// A network service that accepts requests but never calls the completion handler,

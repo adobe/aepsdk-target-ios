@@ -15,6 +15,7 @@ import AEPIdentity
 import AEPLifecycle
 @testable import AEPServices
 @testable import AEPTarget
+import AEPTestUtils
 
 import Foundation
 import XCTest
