@@ -43,15 +43,15 @@ let package = Package(
         )
     ],
     dependencies: [
-        .package(name: \"AEPCore\", url: \"https://github.com/adobe/aepsdk-core-ios.git\", .branch(\"main\")),
+        .package(url: \"https://github.com/adobe/aepsdk-core-ios.git\", branch: \"ios-27\"),
         .package(name: \"AEPTarget\", path: \"../\")
     ],
     targets: [
         .target(
             name: \"Swift6Consumer\",
             dependencies: [
-                .product(name: \"AEPCore\", package: \"AEPCore\"),
-                .product(name: \"AEPServices\", package: \"AEPCore\"),
+                .product(name: \"AEPCore\", package: \"aepsdk-core-ios\"),
+                .product(name: \"AEPServices\", package: \"aepsdk-core-ios\"),
                 .product(name: \"AEPTarget\", package: \"AEPTarget\"),
             ],
             swiftSettings: [
