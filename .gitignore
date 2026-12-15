@@ -91,4 +91,13 @@ fastlane/test_output
 
 iOSInjectionProject/
 
-Pods/
+# Only the root Package.resolved is ignored (a library must not pin its consumers);
+# the test and sample app projects commit theirs.
+/Package.resolved
+
+## Temporary packages created by Makefile scripts
+TestProject/
+Swift6Consumer/
+
+## Released dependency XCFrameworks downloaded by `make setup-deps`
+.deps/
