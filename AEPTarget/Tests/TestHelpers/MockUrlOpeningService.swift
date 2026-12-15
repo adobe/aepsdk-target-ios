@@ -11,6 +11,7 @@
  */
 
 import AEPServices
+import Foundation
 
 class MockUrlOpeningService: URLOpening {
     var openUrlCalled = false
