@@ -1,6 +1,5 @@
 # AEPTarget
 
-[![Cocoapods](https://img.shields.io/github/v/release/adobe/aepsdk-target-ios?label=CocoaPods&logo=apple&logoColor=white&color=orange&sort=semver)](https://cocoapods.org/pods/AEPTarget)
 [![SPM](https://img.shields.io/github/v/release/adobe/aepsdk-target-ios?label=SPM&logo=apple&logoColor=white&color=orange&sort=semver)](https://github.com/adobe/aepsdk-target-ios/releases)
 [![CircleCI](https://img.shields.io/circleci/project/github/adobe/aepsdk-target-ios/main.svg?logo=circleci&label=Build)](https://circleci.com/gh/adobe/workflows/aepsdk-target-ios)
 <!--[![Code Coverage](https://img.shields.io/codecov/c/github/adobe/aepsdk-target-ios/main.svg?logo=codecov&label=Coverage)](https://codecov.io/gh/adobe/aepsdk-target-ios/branch/main)-->
@@ -15,18 +14,7 @@ The `AEPTarget` helps test, personalize, and optimize mobile app experiences bas
 
 ## Installation
 
-### [CocoaPods](https://guides.cocoapods.org/using/using-cocoapods.html)
-
-```ruby
-# Podfile
-use_frameworks!
-
-# for app development, include all the following pods
-target 'YOUR_TARGET_NAME' do
-    pod 'AEPTarget'
-    pod 'AEPCore'
-end
-```
+AEPTarget is distributed through Swift Package Manager and as an XCFramework.
 
 ### [Swift Package Manager](https://github.com/apple/swift-package-manager)
 
@@ -53,40 +41,49 @@ targets: [
 
 ### Binaries
 
-Run the following command, from the project root directory, to generate the `AEPTarget.xcframework` in the `build` directory. But, first run `make pod-install` command to ensure the dependencies are installed.
+Run the following command, from the project root directory, to generate the `AEPTarget.xcframework` in the `build` directory. It downloads the released core XCFrameworks into `.deps` first (`make setup-deps`).
 
-``` 
+```
 make archive
-``` 
+```
 
 ## Development
 
-The first time you clone or download the project, you should run the following from the root directory to setup the environment:
+The project uses Swift Package Manager only. AEPTarget supports iOS only.
+
+| Path | Purpose |
+| --- | --- |
+| `Package.swift` | The shipped `AEPTarget` library |
+| `TestApps/AEPTargetSPMTests/AEPTargetSPMTests.xcodeproj` | Unit, functional and integration tests. Uses this checkout as a local package and resolves AEPCore, AEPAnalytics, AEPTestUtils and SwiftyJSON by URL |
+| `TestApps/AEPTargetTestApps.xcodeproj` | Sample apps (`AEPTargetDemoApp`, `AEPTargetDemoObjCApp`) |
+| `AEPTarget.xcodeproj` | Framework target used only to build the release XCFramework |
+
+To try local changes of another AEP package, drag its folder into the open project in Xcode (local package override). Do not commit that change.
+
+#### Open the projects
 
 ~~~
-make pod-install
-~~~
-
-Subsequently, you can make sure your environment is updated by running the following:
-
-~~~
-make pod-update
-~~~
-
-#### Open the Xcode workspace
-Open the workspace in Xcode by running the following command from the root directory of the repository:
-
-~~~
-make open
+make open-tests   # test project
+make open-app     # sample apps
+make open         # framework project (downloads the core XCFrameworks into .deps first)
 ~~~
 
 #### Command line integration
 
-You can run all the test suites from command line:
+| Command | What it does |
+| --- | --- |
+| `make test` | Unit, functional and integration tests on iOS |
+| `make unit-test-ios`, `make functional-test-ios`, `make integration-test-ios` | One test suite |
+| `make build-sample-apps` | Builds every sample app |
+| `make archive` | Builds `AEPTarget.xcframework` against the released core XCFrameworks (`make setup-deps`) |
+| `make test-SPM-integration` | Builds a package that depends on this checkout |
+| `make build-swift6`, `make test-swift6-consumer` | Swift 6 language mode build and Swift 6 consumer |
+| `make build-min-toolchain` | Builds the package with the active toolchain (CI runs it on Xcode 15.4) |
+| `make check-test-setup` | Checks that tests stay out of `Package.swift` and the framework project matches it |
+| `make lint` | Runs SwiftLint (`brew install swiftlint`) |
 
-~~~
-make test
-~~~
+### Kept until aepsdk-commons is fixed
+The GitHub `release.yml` workflow calls the shared [aepsdk-commons](https://github.com/adobe/aepsdk-commons) release workflow, which still runs CocoaPods steps in its released versions. Until those steps become optional, this repository keeps a stub `Gemfile` (for `bundle install`) and the no-op `make ci-pod-install` and `make test-podspec` targets. CocoaPods is not used anywhere else.
 
 ## Documentation
 
