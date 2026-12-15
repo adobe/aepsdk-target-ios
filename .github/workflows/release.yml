@@ -24,12 +24,6 @@ on:
         required: true
         default: true
 
-      pod-publish-extensions:
-        description: 'Publish AEPTarget to Cocoapods.'
-        type: boolean
-        required: true
-        default: false
-
 jobs:
   release:
     permissions:
@@ -38,9 +32,9 @@ jobs:
     with:
       tag: ${{ github.event.inputs.tag }}
       create-github-release: ${{ github.event.inputs.create-github-release == 'true' && 'AEPTarget' || '' }}
-      pod-publish-extensions: ${{ github.event.inputs.pod-publish-extensions == 'true' && 'AEPTarget' || '' }}
+      # CocoaPods distribution was removed; no pods are published.
+      pod-publish-extensions: ''
       version-validation-paths: >
         AEPTarget.xcodeproj/project.pbxproj,
-        AEPTarget/Sources/TargetConstants.swift,
-        AEPTarget.podspec
+        AEPTarget/Sources/TargetConstants.swift
     secrets: inherit

@@ -12,6 +12,7 @@
 
 @testable import AEPCore
 @testable import AEPTarget
+import AEPTestUtils
 import XCTest
 
 class TargetPublicAPITests: XCTestCase {

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme
-   LastUpgradeVersion = "1240"
-   version = "1.3">
+   LastUpgradeVersion = "2700"
+   version = "1.7">
    <BuildAction
       parallelizeBuildables = "YES"
       buildImplicitDependencies = "YES">
@@ -14,10 +14,10 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "92C44A7B25DB0D39000175FB"
-               BuildableName = "AEPTargetDemoApp.app"
-               BlueprintName = "AEPTargetDemoApp"
-               ReferencedContainer = "container:AEPTarget.xcodeproj">
+               BlueprintIdentifier = "8C97D6C6FF23F8D4A18617D6"
+               BuildableName = "AEPTargetDemoObjCApp.app"
+               BlueprintName = "AEPTargetDemoObjCApp"
+               ReferencedContainer = "container:AEPTargetTestApps.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -27,24 +27,11 @@
       selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
       shouldUseLaunchSchemeArgsEnv = "YES">
-      <Testables>
-         <TestableReference
-            skipped = "NO">
-            <BuildableReference
-               BuildableIdentifier = "primary"
-               BlueprintIdentifier = "78D5030D2551FCCE00966553"
-               BuildableName = "AEPTargetTests.xctest"
-               BlueprintName = "AEPTargetTests"
-               ReferencedContainer = "container:AEPTarget.xcodeproj">
-            </BuildableReference>
-         </TestableReference>
-      </Testables>
    </TestAction>
    <LaunchAction
       buildConfiguration = "Debug"
       selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
-      enableAddressSanitizer = "YES"
       launchStyle = "0"
       useCustomWorkingDirectory = "NO"
       ignoresPersistentStateOnLaunch = "NO"
@@ -54,20 +41,13 @@
       <BuildableProductRunnable
          runnableDebuggingMode = "0">
          <BuildableReference
-            BuildableIdentifier = "primary"
-            BlueprintIdentifier = "92C44A7B25DB0D39000175FB"
-            BuildableName = "AEPTargetDemoApp.app"
-            BlueprintName = "AEPTargetDemoApp"
-            ReferencedContainer = "container:AEPTarget.xcodeproj">
-         </BuildableReference>
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "8C97D6C6FF23F8D4A18617D6"
+               BuildableName = "AEPTargetDemoObjCApp.app"
+               BlueprintName = "AEPTargetDemoObjCApp"
+               ReferencedContainer = "container:AEPTargetTestApps.xcodeproj">
+            </BuildableReference>
       </BuildableProductRunnable>
-      <AdditionalOptions>
-         <AdditionalOption
-            key = "NSZombieEnabled"
-            value = "YES"
-            isEnabled = "YES">
-         </AdditionalOption>
-      </AdditionalOptions>
    </LaunchAction>
    <ProfileAction
       buildConfiguration = "Release"
@@ -78,12 +58,12 @@
       <BuildableProductRunnable
          runnableDebuggingMode = "0">
          <BuildableReference
-            BuildableIdentifier = "primary"
-            BlueprintIdentifier = "92C44A7B25DB0D39000175FB"
-            BuildableName = "AEPTargetDemoApp.app"
-            BlueprintName = "AEPTargetDemoApp"
-            ReferencedContainer = "container:AEPTarget.xcodeproj">
-         </BuildableReference>
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "8C97D6C6FF23F8D4A18617D6"
+               BuildableName = "AEPTargetDemoObjCApp.app"
+               BlueprintName = "AEPTargetDemoObjCApp"
+               ReferencedContainer = "container:AEPTargetTestApps.xcodeproj">
+            </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>
    <AnalyzeAction
